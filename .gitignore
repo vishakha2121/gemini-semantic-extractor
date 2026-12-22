@@ -45659,19 +45659,3 @@ __pycache__/
 *$py.class
 *.so
 .Python
-venv/
-env/
-ENV/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-*.egg-info/
-.eggs/
-dist/
-build/
-
-# ==========================================
-# ENVIRONMENT / SECRETS (SABSE IMPORTANT)
-# ==========================================
-.env
-.env.local
